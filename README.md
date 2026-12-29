@@ -1,3 +1,4 @@
+[![Actions Status](https://github.com/karupanerura/Filter-FatArrowWithScalar/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Filter-FatArrowWithScalar/actions)
 # NAME
 
 Filter::FatArrowWithScalar - Just an idea.

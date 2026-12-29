@@ -1,5 +1,5 @@
 name = "Filter-FatArrowWithScalar"
-# badges = ["travis"]
+badges = ["github-actions/test.yml"]
 authority="cpan:MF"
 
 module_maker="ModuleBuildTiny"
